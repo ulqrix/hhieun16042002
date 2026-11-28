@@ -10,6 +10,11 @@
     </a>
   </p>
 
+  <!-- Coding Cat Companion -->
+  <p align="center">
+    <img src="https://media.giphy.com/media/unQ3IJU2RG7DO/giphy.gif" width="160" alt="Coding Cat" />
+  </p>
+
   <!-- Status Badges -->
   <p align="center">
     <a href="mailto:nguyenhhieu160402@gmail.com"><img src="https://img.shields.io/badge/PLAYER-hhieun16042002-8a2be2?style=for-the-badge&logo=github&logoColor=white" /></a>
