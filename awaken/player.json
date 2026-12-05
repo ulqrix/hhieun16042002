@@ -1,8 +1,8 @@
 {
-  "login": "hhieun16042002",
-  "level": 1,
+  "login": "ulqrix",
+  "level": 2,
   "overall": "E",
-  "overallPercentile": 0.031058998318890453,
+  "overallPercentile": 0.0336534317452291,
   "layout": "default",
   "class": {
     "name": "Illusionist",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 3,
+      "value": 6,
       "rank": "E",
-      "percentile": 0.08369112026801168
+      "percentile": 0.12873146485808037
     },
     {
       "code": "AGI",
@@ -48,7 +48,15 @@
       "percentile": 0
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "level",
+      "subject": "Level",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-05T03:24:57.895Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -68,7 +76,7 @@
     {
       "id": "relentless",
       "tier": 0,
-      "value": 3
+      "value": 6
     },
     {
       "id": "unbroken",
@@ -88,12 +96,12 @@
     {
       "id": "weekend-warrior",
       "tier": 3,
-      "value": 70
+      "value": 73
     },
     {
       "id": "gate-opener",
       "tier": 1,
-      "value": 7
+      "value": 9
     },
     {
       "id": "raider",
@@ -138,12 +146,12 @@
     {
       "id": "berserker",
       "tier": 0,
-      "value": 4
+      "value": 7
     },
     {
       "id": "diligent",
       "tier": 0,
-      "value": 7
+      "value": 9
     },
     {
       "id": "daily-grinder",
@@ -179,6 +187,11 @@
   "quests": {
     "days": [
       {
+        "date": "2026-12-04",
+        "cleared": 0,
+        "total": 3
+      },
+      {
         "date": "2026-11-27",
         "cleared": 0,
         "total": 3
@@ -192,5 +205,5 @@
     "escapes": 0,
     "kinds": []
   },
-  "syncedAt": "2026-11-28T07:27:10.305Z"
+  "syncedAt": "2026-12-05T03:24:57.895Z"
 }
