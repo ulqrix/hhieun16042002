@@ -2,7 +2,7 @@
   "login": "ulqrix",
   "level": 2,
   "overall": "E",
-  "overallPercentile": 0.0336534317452291,
+  "overallPercentile": 0.3413655633109378,
   "layout": "default",
   "class": {
     "name": "Illusionist",
@@ -25,9 +25,9 @@
     },
     {
       "code": "INT",
-      "value": 0,
-      "rank": "E",
-      "percentile": 0
+      "value": 1,
+      "rank": "B",
+      "percentile": 0.7872854778967882
     },
     {
       "code": "VIT",
@@ -50,6 +50,20 @@
   ],
   "events": [
     {
+      "kind": "stat",
+      "subject": "INT",
+      "from": "E",
+      "to": "B",
+      "at": "2026-12-05T11:44:33.014Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "quickdraw",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-05T11:44:33.014Z"
+    },
+    {
       "kind": "level",
       "subject": "Level",
       "from": "1",
@@ -65,8 +79,8 @@
     },
     {
       "id": "quickdraw",
-      "tier": 0,
-      "value": 0
+      "tier": 1,
+      "value": 1
     },
     {
       "id": "yolo",
@@ -96,7 +110,7 @@
     {
       "id": "weekend-warrior",
       "tier": 3,
-      "value": 73
+      "value": 75
     },
     {
       "id": "gate-opener",
@@ -205,5 +219,5 @@
     "escapes": 0,
     "kinds": []
   },
-  "syncedAt": "2026-12-05T03:24:57.895Z"
+  "syncedAt": "2026-12-05T11:44:33.014Z"
 }
